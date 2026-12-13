@@ -12,9 +12,8 @@ The goal of this repository is to practice end-to-end ML workflows: from data cl
 
 | # | Competition | Task Type | Key Techniques & Models | Best Score | Leaderboard | Solution |
 | :-: | :--- | :--- | :--- | :-: | :-: | :-: |
-| 01 | [Titanic - Machine Learning from Disaster](https://kaggle.com) | Binary Classification | Feature Engineering, CatBoost, Stacking, Random Forest, Catboost | `0.80143` (Accuracy) | Top 10% | [Folder](./01-titanic) |
-
-| 03 | *Next Competition Name* | *NLP / CV / Tabular* | *In progress...* | `-` | `-` | `-` |
+| 01 | [Titanic - Machine Learning from Disaster](https://kaggle.com) | Binary Classification | Feature Engineering, CatBoost, Stacking, Random Forest, Logistic Regression | `0.80143` (Accuracy) | Top 10% | [Folder](./01-titanic) |
+| 02 | *Next Competition Name* | *NLP / CV / Tabular* | *In progress...* | `-` | `-` | `-` |
 
 ---
 
