@@ -27,7 +27,8 @@ kaggle-competitions/
 │   ├── ...              # Notebooks 01, 02, 03 ... 
 │   └── README.md        # Detailed problem description, hypotheses, and results
 ├── 02-house-prices/
-│   └── ...
+│   ├── ...              # Notebooks 01, 02, 03 ... 
+│   └── README.md        # Detailed problem description, hypotheses, and results
 ├── .gitignore           # Ignored data files, model weights, and system cache
 ├── requirements.txt     # Core Python dependencies
 └── README.md            # Main portfolio overview
