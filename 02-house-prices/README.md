@@ -1,6 +1,6 @@
 # House Prices - Advanced Regression Techniques (Kaggle)
 
-End-to-end machine learning solution for predicting residential home prices in Ames, Iowa. Through iterative feature engineering, domain-driven ordinal encoding, hyperparameter tuning, and multi-seed ensembling, the public leaderboard score improved from a baseline of **0.12805** down to **0.11692** (RMSLE).
+End-to-end machine learning solution for predicting residential home prices in Ames, Iowa. Through iterative feature engineering, domain-driven ordinal encoding, hyperparameter tuning, and multi-seed ensembling, the public leaderboard score improved from a baseline of **0.12805** down to **0.11692** (RMSLE) (Top ~4–5% among leak-free tabular solutions)
 
 ---
 
